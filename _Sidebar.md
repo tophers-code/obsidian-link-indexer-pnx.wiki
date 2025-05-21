@@ -1,0 +1,1 @@
+[Home Page](https://github.com/tophers-code/obsidian-link-indexer-pnx/wiki)
